@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>The Outfit Archive | Digital Wardrobe and Style Book</title>
+    <meta
+      name="description"
+      content="The Outfit Archive prototype: a customisable digital wardrobe and printed outfit archive book."
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header" aria-label="Primary navigation">
+      <a class="brand logo-mark small" href="#cover" aria-label="The Outfit Archive home">
+        <span>The</span><strong>Out</strong><strong>Fit</strong><strong>Archive</strong>
+      </a>
+      <nav class="nav-links" aria-label="Main menu">
+        <a href="#wardrobe">Digital Wardrobe</a>
+        <a href="#book">Book Purchase</a>
+      </nav>
+      <a class="header-action" href="#subscribe">My Account</a>
+    </header>
+
+    <main id="cover">
+      <section class="cover-hero" aria-labelledby="cover-title">
+        <div class="logo-mark cover-logo">
+          <span>The</span>
+          <strong>Out</strong>
+          <strong>Fit</strong>
+          <strong>Archive</strong>
+        </div>
+        <p class="cover-subtitle">Personal wardrobe edition</p>
+      </section>
+
+      <section id="wardrobe" class="info-section upload-section" aria-labelledby="account-title">
+        <div class="copy-block">
+          <p class="eyebrow">Digital Wardrobe</p>
+          <h1 id="account-title">Nothing to wear?</h1>
+          <p>
+            The Outfit Archive lets you photograph your own wardrobe, catalogue each piece, and mix
+            outfits without buying more clothes. Digital members can update their wardrobe whenever
+            they want.
+          </p>
+        </div>
+
+        <div class="account-panel">
+          <p class="status-pill">Subscription active</p>
+          <h2>My Account</h2>
+          <dl>
+            <div>
+              <dt>Plan</dt>
+              <dd>Digital Wardrobe</dd>
+            </div>
+            <div>
+              <dt>Archive</dt>
+              <dd>75 items uploaded</dd>
+            </div>
+            <div>
+              <dt>Access</dt>
+              <dd>Unlocked</dd>
+            </div>
+          </dl>
+          <a class="button primary" href="#member-wardrobe">Open Wardrobe</a>
+        </div>
+      </section>
+
+      <section id="member-wardrobe" class="wardrobe-machine member-wardrobe" aria-labelledby="wardrobe-title">
+        <div class="member-header">
+          <p class="status-pill">Subscription active</p>
+          <h2 id="wardrobe-title">Digital Wardrobe</h2>
+        </div>
+        <div class="machine-screen">
+          <div class="match-window" aria-live="polite">
+            <div class="garment-row" data-category="tops">
+              <button class="row-arrow" type="button" data-direction="-1" aria-label="Previous top">&lsaquo;</button>
+              <figure class="garment-card">
+                <img src="assets/cutouts/top-834a8177.png" alt="Black cropped top">
+              </figure>
+              <button class="row-arrow" type="button" data-direction="1" aria-label="Next top">&rsaquo;</button>
+            </div>
+
+            <div class="garment-row" data-category="bottoms">
+              <button class="row-arrow" type="button" data-direction="-1" aria-label="Previous bottom">&lsaquo;</button>
+              <figure class="garment-card">
+                <img src="assets/cutouts/bottom-834a8056.png" alt="Light blue jeans">
+              </figure>
+              <button class="row-arrow" type="button" data-direction="1" aria-label="Next bottom">&rsaquo;</button>
+            </div>
+
+            <div class="garment-row" data-category="shoes">
+              <button class="row-arrow" type="button" data-direction="-1" aria-label="Previous shoes">&lsaquo;</button>
+              <figure class="garment-card">
+                <img src="assets/cutouts/shoe-img-8418.png" alt="Silver heels">
+              </figure>
+              <button class="row-arrow" type="button" data-direction="1" aria-label="Next shoes">&rsaquo;</button>
+            </div>
+          </div>
+
+          <div class="wardrobe-actions">
+            <button type="button" data-randomise>Mis-Match</button>
+            <button type="button" data-save>Save Outfit</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="upload" class="info-section upload-section" aria-labelledby="upload-title">
+        <div class="copy-block">
+          <p class="eyebrow">Member upload</p>
+          <h1>Add new pieces.</h1>
+          <p>
+            Upload a clear photo of a garment to add it into your active digital wardrobe.
+          </p>
+        </div>
+
+        <form class="upload-panel" id="upload-form" aria-labelledby="upload-title">
+          <h2 id="upload-title">Add to your archive</h2>
+          <label>
+            Category
+            <select id="upload-category">
+              <option value="tops">Top</option>
+              <option value="bottoms">Bottom</option>
+              <option value="shoes">Shoes</option>
+            </select>
+          </label>
+          <label>
+            Garment name
+            <input id="upload-name" type="text" value="New archive piece" maxlength="32">
+          </label>
+          <label>
+            Photo
+            <input id="upload-photo" type="file" accept="image/*">
+          </label>
+          <p id="save-note" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section id="book" class="info-section book-section" aria-labelledby="book-title">
+        <figure class="product-gallery" aria-label="Printed book product photos">
+          <button class="gallery-arrow" type="button" data-gallery-direction="-1" aria-label="Previous book photo">&lsaquo;</button>
+          <img class="book-product-image" src="assets/book-gallery/book-photo-8658.png" alt="The Outfit Archive book held in a studio photograph">
+          <button class="gallery-arrow" type="button" data-gallery-direction="1" aria-label="Next book photo">&rsaquo;</button>
+        </figure>
+
+        <div class="commerce-copy">
+          <p class="eyebrow">Book purchase</p>
+          <h2 id="book-title">A printed archive of your wardrobe.</h2>
+          <p>
+            Upload your clothing photos and receive a physical flipbook-style wardrobe catalogue.
+            The book is the permanent version; the subscription keeps the digital wardrobe editable.
+          </p>
+          <div class="product-options">
+            <article>
+              <h3>Archive Book</h3>
+              <p class="price">&pound;30</p>
+              <a class="button secondary" href="mailto:hello@theoutfitarchive.com?subject=The Outfit Archive book order">Pre-order book</a>
+            </article>
+            <article id="subscribe">
+              <h3>Digital Wardrobe</h3>
+              <p class="price">&pound;8<span>/month</span></p>
+              <a class="button primary" href="mailto:hello@theoutfitarchive.com?subject=The Outfit Archive subscription">Start subscription</a>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>The Outfit Archive</p>
+      <a href="mailto:hello@theoutfitarchive.com">hello@theoutfitarchive.com</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
